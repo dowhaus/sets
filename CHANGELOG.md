@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/dowhaus/sets/compare/v0.2.0...v0.2.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update go module directive to v1.27.5 ([#12](https://github.com/dowhaus/sets/issues/12)) ([953809c](https://github.com/dowhaus/sets/commit/953809c816381d8166b57759b5054cb0919ba9f6))
+
 ## [0.2.0](https://github.com/dowhaus/sets/compare/v0.1.0...v0.2.0) (2026-12-04)
 
 
